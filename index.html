@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Registeration Form</title>
+</head>
+<body>
+    <h1>Registeration Form for Admission in ABC School</h1>
+    <form action="./answer.html">
+        <b>Student Name:</b>
+        <input type="text" name="username" placeholder="Enter Student Name here................" required>
+        <b>Password for Web Portal:</b>
+        <input type="password" name="password" placeholder="Enter Password for Web Portal" required>
+        <b>Email:</b>
+        <input type="email" name="email" placeholder="Enter Email here for all Report of your child" required>
+        <b>Phone Number:</b>
+        <input type="number" name="number" placeholder="Enter Phone Number for Emergency" required>
+        <b>Select Class:</b>
+        <select name="Class" required>
+            <option value="Select Class">Select Class</option>
+            <option value="1st">1st(Primary)</option>
+            <option value="2nd">2nd(Primary)</option>
+            <option value="1st">3rd(Primary)</option>
+            <option value="1st">4th(Primary)</option>
+            <option value="1st">5th(Primary)</option>
+            <option value="1st">6th(Secondary)</option>
+            <option value="1st">7th(Secondary)</option>
+            <option value="1st">8th(Secondary)</option>
+            <option value="1st">9th</option>
+            <option value="1st">10th(Matric)</option>
+        </select>
+        <br>
+        <br>
+        <b>How do you want to study:</b>
+        <br>
+        <input type="radio" name="online" value="Online">Online
+        <input type="radio" name="onsite" value="On Site">Onsite
+        <br>
+        <b>Please add the picture of Student:</b>
+        <br>
+        <input type="file" name="file" value="add">
+        <br>
+        <br>
+        <textarea name="comments" cols="20" rows="4">Enter your Suggestion here for ABC School</textarea>
+        <br>
+        <br>
+        <input type="submit" name="submit" value="submit">
+
+    </form>
+</body>
+</html>
